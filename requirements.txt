@@ -1,0 +1,10 @@
+streamlit
+phidata
+firecrawl-py
+python-dotenv
+pydantic
+google-generativeai
+ollama
+requests
+beautifulsoup4
+lxml
